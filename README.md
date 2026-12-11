@@ -1,5 +1,10 @@
 # Lingo.dev Ruby SDK
 
+> [!WARNING]
+> This SDK is deprecated and no longer maintained. It calls the V1 API, which stops on 29 January 2027.
+> Call the V2 jobs API instead, from any language over HTTP: https://lingo.dev/docs/devtools/api/jobs-over-http
+> To move existing code, see https://lingo.dev/docs/devtools/api/migration
+
 A Ruby SDK for integrating with the [Lingo.dev](https://lingo.dev) localization and translation API. Localize text, objects, and chat messages with support for batch operations, progress tracking, and concurrent processing.
 
 ## Overview

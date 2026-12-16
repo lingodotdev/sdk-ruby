@@ -1,6 +1,9 @@
 # frozen_string_literal: true
 
 require_relative "lingodotdev/version"
+
+warn("The lingodotdev gem is deprecated and no longer maintained; it calls the V1 API, which stops on 29 January 2027. Use the V2 jobs API instead: https://lingo.dev/en/docs/api/jobs")
+
 require 'net/http'
 require 'uri'
 require 'json'

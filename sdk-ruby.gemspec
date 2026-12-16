@@ -10,6 +10,7 @@ Gem::Specification.new do |spec|
 
   spec.summary = "Ruby SDK for Lingo.dev"
   spec.description = "Ruby SDK for integrating with the Lingo.dev localization and translation engine API."
+  spec.post_install_message = "The lingodotdev gem is deprecated and no longer maintained; it calls the V1 API, which stops on 29 January 2027. Use the V2 jobs API instead: https://lingo.dev/en/docs/api/jobs"
   spec.homepage = "https://github.com/lingodotdev/sdk-ruby"
   spec.required_ruby_version = ">= 3.2.0"
 
